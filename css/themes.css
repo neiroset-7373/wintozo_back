@@ -1,0 +1,122 @@
+/* Только цвета — layout в main.css */
+
+:root {
+  --font: "Manrope", system-ui, sans-serif;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --transition-theme: background 0.45s ease, color 0.35s ease, box-shadow 0.45s ease;
+}
+
+/* Тёмная */
+[data-theme="dark"] {
+  --bg0: #0a0b12;
+  --bg1: #12142a;
+  --bg2: #1a1d38;
+  --text: #f0f2ff;
+  --text-muted: #9aa3c7;
+  --accent: #6c8cff;
+  --accent2: #a78bfa;
+  --glow: rgba(108, 140, 255, 0.55);
+  --glow-soft: rgba(167, 139, 250, 0.35);
+  --card: rgba(26, 29, 56, 0.72);
+  --border: rgba(255, 255, 255, 0.08);
+  --btn-text: #0a0b12;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  --gradient-page: radial-gradient(120% 90% at 10% 0%, #252a55 0%, transparent 55%),
+    radial-gradient(90% 70% at 100% 20%, #1e2048 0%, transparent 50%), linear-gradient(165deg, #0a0b12, #12142a 45%, #0d0f1c);
+}
+
+/* Неоновая */
+[data-theme="neon"] {
+  --bg0: #070710;
+  --bg1: #0d0a1a;
+  --bg2: #15082a;
+  --text: #f5ecff;
+  --text-muted: #c4a8e8;
+  --accent: #ff2bd6;
+  --accent2: #00f5ff;
+  --glow: rgba(255, 43, 214, 0.6);
+  --glow-soft: rgba(0, 245, 255, 0.45);
+  --card: rgba(21, 8, 42, 0.75);
+  --border: rgba(0, 245, 255, 0.15);
+  --btn-text: #070710;
+  --shadow: 0 0 60px rgba(255, 43, 214, 0.25), 0 24px 80px rgba(0, 0, 0, 0.65);
+  --gradient-page: radial-gradient(ellipse at 20% 10%, rgba(255, 43, 214, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 30%, rgba(0, 245, 255, 0.18) 0%, transparent 45%),
+    linear-gradient(160deg, #070710, #12081f 50%, #070710);
+}
+
+/* Розовая (светлая, PREMIUM) */
+[data-theme="pink"] {
+  --bg0: #fff5fb;
+  --bg1: #ffe8f3;
+  --bg2: #ffd6ea;
+  --text: #2d1535;
+  --text-muted: #7a4d6a;
+  --accent: #ff4da6;
+  --accent2: #b84dff;
+  --glow: rgba(255, 77, 166, 0.45);
+  --glow-soft: rgba(184, 77, 255, 0.3);
+  --card: rgba(255, 255, 255, 0.72);
+  --border: rgba(255, 77, 166, 0.2);
+  --btn-text: #ffffff;
+  --shadow: 0 20px 60px rgba(255, 77, 166, 0.22);
+  --gradient-page: radial-gradient(100% 80% at 0% 0%, #ffd0ec 0%, transparent 50%),
+    radial-gradient(80% 60% at 100% 10%, #e8d4ff 0%, transparent 45%), linear-gradient(180deg, #fff8fc, #ffe8f3);
+}
+
+/* Светлая */
+[data-theme="light"] {
+  --bg0: #f4f7ff;
+  --bg1: #e8eeff;
+  --bg2: #dce5ff;
+  --text: #152238;
+  --text-muted: #4a5b78;
+  --accent: #3b7cff;
+  --accent2: #00c2ff;
+  --glow: rgba(59, 124, 255, 0.4);
+  --glow-soft: rgba(0, 194, 255, 0.28);
+  --card: rgba(255, 255, 255, 0.82);
+  --border: rgba(59, 124, 255, 0.15);
+  --btn-text: #ffffff;
+  --shadow: 0 20px 55px rgba(59, 124, 255, 0.18);
+  --gradient-page: radial-gradient(90% 70% at 10% 0%, #cfe0ff 0%, transparent 50%),
+    radial-gradient(70% 50% at 100% 0%, #d4f4ff 0%, transparent 45%), linear-gradient(180deg, #f7f9ff, #e8eeff);
+}
+
+/* Лесная */
+[data-theme="forest"] {
+  --bg0: #f0fff4;
+  --bg1: #dcf5e4;
+  --bg2: #b8e8c8;
+  --text: #0f2918;
+  --text-muted: #2d6b45;
+  --accent: #1fa65a;
+  --accent2: #0d8f6e;
+  --glow: rgba(31, 166, 90, 0.42);
+  --glow-soft: rgba(13, 143, 110, 0.3);
+  --card: rgba(255, 255, 255, 0.8);
+  --border: rgba(31, 166, 90, 0.22);
+  --btn-text: #ffffff;
+  --shadow: 0 20px 55px rgba(31, 166, 90, 0.2);
+  --gradient-page: radial-gradient(90% 70% at 0% 0%, #c8f5d4 0%, transparent 50%),
+    radial-gradient(70% 50% at 100% 10%, #a8e8dc 0%, transparent 45%), linear-gradient(180deg, #f4fff7, #dcf5e4);
+}
+
+/* Белая */
+[data-theme="white"] {
+  --bg0: #ffffff;
+  --bg1: #f6f7fb;
+  --bg2: #eceef5;
+  --text: #1a1d26;
+  --text-muted: #5c6378;
+  --accent: #5b6cf0;
+  --accent2: #8b5cf6;
+  --glow: rgba(91, 108, 240, 0.35);
+  --glow-soft: rgba(139, 92, 246, 0.22);
+  --card: rgba(255, 255, 255, 0.95);
+  --border: rgba(26, 29, 38, 0.08);
+  --btn-text: #ffffff;
+  --shadow: 0 18px 50px rgba(26, 29, 38, 0.1);
+  --gradient-page: radial-gradient(80% 60% at 50% -10%, #eef0ff 0%, transparent 55%), linear-gradient(180deg, #ffffff, #f6f7fb);
+}
